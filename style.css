@@ -1,0 +1,180 @@
+/* 1. VARIABEL WARNA & DASAR */
+:root { 
+    --forest-green: #8db771; 
+    --apple-red: #a52323; 
+    --cream: #FAF9F6; 
+    --dark-green: #5e8a4a;
+}
+
+body { 
+    background-color: var(--cream); 
+    font-family: 'Poppins', sans-serif; 
+    padding-bottom: 80px; 
+    margin: 0; 
+}
+
+/* 2. HEADER & NAVBAR */
+.navbar, .header-nav-fixed { 
+    background: var(--forest-green) !important; 
+    border-bottom: 4px solid var(--apple-red); 
+    height: 70px; 
+    width: 100%; 
+    z-index: 1100;
+}
+.header-nav-fixed { 
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    display: flex; 
+    align-items: center; 
+}
+
+/* 3. SLIDER & GAMBAR */
+.carousel-item img { 
+    height: 400px; 
+    object-fit: cover; 
+}
+
+.img-square-container { 
+    width: 100%; 
+    aspect-ratio: 1 / 1; 
+    overflow: hidden; 
+    border-radius: 12px; 
+    background-color: #fff;
+    transition: 0.3s ease;
+}
+
+.img-square-container img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    transition: transform 0.5s ease;
+}
+
+/* Hover effect pada produk */
+a:hover .img-square-container img {
+    transform: scale(1.1);
+}
+
+/* 4. KATEGORI BULAT */
+.cat-circle { 
+    width: 80px; 
+    height: 80px; 
+    border-radius: 50%; 
+    overflow: hidden; 
+    border: 3px solid var(--forest-green); 
+    margin: 0 auto; 
+    transition: 0.3s; 
+    background: #fff;
+}
+
+.cat-circle img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+}
+
+.cat-circle:hover { 
+    transform: translateY(-5px); 
+    border-color: var(--apple-red); 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* 5. SUPER DEAL CARD (HOT PROMO) */
+.super-deal-card { 
+    background: linear-gradient(45deg, #ff7675, #fab1a0); 
+    color: white; 
+    transition: 0.3s; 
+}
+
+.super-deal-card:hover { 
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+
+/* 6. VIDEO & CONTACT */
+.divider-line { 
+    border: 0; 
+    height: 1px; 
+    background: #ddd; 
+    opacity: 1; 
+    width: 80%; 
+    margin: 40px auto; 
+}
+
+.video-wrapper video { 
+    max-height: 400px; 
+    width: 100%;
+    object-fit: cover; 
+    border-right: 8px solid var(--apple-red); 
+    border-radius: 12px;
+}
+
+.contact-box { 
+    border-left: 8px solid var(--apple-red) !important; 
+    background: white; 
+    border-radius: 15px;
+}
+
+/* 7. VARIAN BUTTONS (Detail Produk) */
+.btn-check:checked + .btn-outline-dark {
+    background-color: var(--forest-green) !important;
+    border-color: var(--forest-green) !important;
+    color: white !important;
+}
+
+.btn-outline-dark {
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+/* 8. NAVBAR BAWAH (MOBILE NAV) */
+.navbar-bottom { 
+    height: 70px; 
+    z-index: 1050; 
+    border-top: 1px solid #eee;
+}
+
+.nav-link-custom { 
+    color: #888; 
+    font-size: 11px; 
+    text-decoration: none; 
+    text-align: center; 
+    transition: 0.3s;
+}
+
+.nav-link-custom i {
+    margin-bottom: 2px;
+}
+
+.nav-link-custom.active { 
+    color: var(--forest-green); 
+    font-weight: bold; 
+}
+
+/* 9. BADGE KERANJANG & PROMO */
+#cart-count-badge { 
+    background: var(--apple-red) !important; 
+    font-size: 10px; 
+    font-weight: bold;
+}
+
+.badge-promo {
+    position: absolute;
+    top: 0;
+    start: 0;
+    background: var(--apple-red);
+    color: white;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: bold;
+    border-bottom-right-radius: 10px;
+    z-index: 5;
+}
+
+/* 10. RESPONSIVE ADJUSTMENTS */
+@media (max-width: 768px) {
+    .carousel-item img { height: 250px; }
+    .cat-circle { width: 65px; height: 65px; }
+    .display-5 { font-size: 2rem; }
+}
